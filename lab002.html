@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LAB-002 | Gestion des rôles Microsoft Entra ID</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+    <!-- En-tête -->
+    <header class="bg-primary text-white py-5">
+        <div class="container">
+            <h1>LAB-002 — Microsoft Entra ID</h1>
+            <p class="lead">
+                Gestion des rôles administratifs et des permissions
+            </p>
+        </div>
+    </header>
+
+    <main class="container my-5">
+
+        <a href="index.html" class="btn btn-outline-primary mb-4">
+            Retour au portfolio
+        </a>
+
+        <!-- Contexte professionnel -->
+        <section class="card shadow-sm mb-4">
+            <div class="card-body">
+                <h2>Contexte du laboratoire</h2>
+
+                <p>
+                    Dans l'entreprise fictive AlpinaTech SA,
+                    un technicien support informatique doit
+                    temporairement disposer de permissions
+                    administratives pour gérer des comptes utilisateurs.
+                </p>
+
+                <p>
+                    L'objectif est de mettre en pratique le contrôle
+                    d'accès basé sur les rôles (RBAC) et le principe
+                    du moindre privilège.
+                </p>
+            </div>
+        </section>
+
+        <!-- Manipulations -->
+        <section class="card shadow-sm mb-4">
+            <div class="card-body">
+                <h2>Manipulations réalisées</h2>
+
+                <ol>
+                    <li>Consultation des rôles Microsoft Entra ID.</li>
+                    <li>Analyse du rôle Administrateur d'utilisateurs.</li>
+                    <li>Vérification des attributions existantes.</li>
+                    <li>Attribution du rôle à Marc Dupont.</li>
+                    <li>Vérification de l'attribution directe.</li>
+                    <li>Révocation du rôle administratif.</li>
+                    <li>Contrôle des permissions après révocation.</li>
+                    <li>Vérification de l'appartenance au groupe GRP-Support-IT.</li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Résultats -->
+        <section class="card shadow-sm mb-4">
+            <div class="card-body">
+                <h2>Résultats obtenus</h2>
+
+                <p>
+                    Le rôle Administrateur d'utilisateurs a été
+                    attribué temporairement au compte fictif
+                    Marc Dupont, puis retiré après vérification.
+                </p>
+
+                <p>
+                    Le compte utilisateur et son appartenance au
+                    groupe de sécurité GRP-Support-IT ont été
+                    conservés après la révocation du rôle.
+                </p>
+
+                <div class="alert alert-success">
+                    Résultat : révocation des permissions
+                    administratives vérifiée avec succès.
+                </div>
+            </div>
+        </section>
+
+        <!-- Preuve visuelle -->
+        <section class="card shadow-sm mb-4">
+            <div class="card-body">
+                <h2>Preuve de révocation du rôle</h2>
+
+                <p>
+                    La capture suivante montre l'absence
+                    d'attribution du rôle Administrateur
+                    d'utilisateurs après sa révocation.
+                </p>
+
+                <img src="images/lab002-role-revoque.png"
+                     class="img-fluid rounded border"
+                     alt="Vérification de la révocation du rôle Administrateur d'utilisateurs">
+
+                <p class="text-muted mt-3">
+                    Figure 1 — Contrôle des affectations
+                    après suppression du rôle administratif.
+                </p>
+            </div>
+        </section>
+
+        <!-- Compétences -->
+        <section class="card shadow-sm mb-4">
+            <div class="card-body">
+                <h2>Compétences développées</h2>
+
+                <span class="badge text-bg-primary">Microsoft Entra ID</span>
+                <span class="badge text-bg-secondary">RBAC</span>
+                <span class="badge text-bg-secondary">IAM</span>
+                <span class="badge text-bg-secondary">Support IT</span>
+                <span class="badge text-bg-secondary">Sécurité</span>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="text-center py-4 bg-dark text-white">
+        <p class="mb-0">
+            Portfolio informatique — Laboratoire LAB-002
+        </p>
+    </footer>
+
+</body>
+</html>
