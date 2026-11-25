@@ -1,0 +1,49 @@
+
+# ==========================================
+# Professional Portfolio - Git Ignore Rules
+# ==========================================
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# JavaScript dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Private keys and certificates
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.old
+*~
+
+# Local backups
+backups/
+archives/
+
+# Test coverage
+coverage/
+
+# Local cache
+.cache/
