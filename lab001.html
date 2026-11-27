@@ -5,7 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>LAB-001 | Microsoft Entra ID</title>
+    <title>LAB-001 | Identités et groupes Microsoft Entra ID</title>
+
+    <meta name="description"
+        content="Laboratoire pratique Microsoft Entra ID consacré à la gestion des identités, des utilisateurs et des groupes de sécurité.">
 
     <!-- Bootstrap 5 -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -23,33 +26,38 @@
         </div>
     </header>
 
-
-    <!-- Capture du laboratoire -->
-    <section class="card shadow-sm mb-4">
-        <div class="card-body">
-
-            <h2>Vérification des appartenances</h2>
-
-            <p>
-                Cette capture montre que l'utilisateur fictif
-                Marc Dupont appartient au groupe de sécurité
-                GRP-Support-IT dans Microsoft Entra ID.
-            </p>
-
-            <img src="images/lab001-groupes.png" class="img-fluid rounded border"
-                alt="Marc Dupont membre du groupe GRP-Support-IT">
-
-            <p class="text-muted mt-3">
-                Figure 1 — Vérification des groupes
-                d'un utilisateur dans Microsoft Entra ID.
-            </p>
-
-        </div>
-    </section>
-
-
-    <!-- Contenu principal -->
     <main class="container my-5">
+
+        <!-- Retour au portfolio -->
+
+        <section class="card shadow-sm mb-4">
+            <!-- Capture du laboratoire -->
+
+            <div class="card-body">
+
+                <h2>Vérification des appartenances</h2>
+
+                <p>
+                    Cette capture montre que l'utilisateur fictif
+                    Marc Dupont appartient au groupe de sécurité
+                    GRP-Support-IT dans Microsoft Entra ID.
+                </p>
+
+                <figure>
+                    <img src="images/lab001-groupes.png" class="img-fluid rounded border"
+                        alt="Marc Dupont membre du groupe GRP-Support-IT" width="1462" height="601">
+
+                    <figcaption class="text-muted mt-3">
+                        Figure 1 — Vérification des groupes
+                        d'un utilisateur dans Microsoft Entra ID.
+                    </figcaption>
+                </figure>
+
+            </div>
+
+        </section>
+
+        <!-- Autres sections -->
 
         <a href="index.html" class="btn btn-outline-primary mb-4">
             Retour au portfolio
@@ -111,6 +119,9 @@
     <footer class="text-center py-4 bg-dark text-white">
         <p class="mb-0">Portfolio informatique — Laboratoire LAB-001</p>
     </footer>
+
+
+
 
 </body>
 
