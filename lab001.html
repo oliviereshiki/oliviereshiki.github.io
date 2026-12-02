@@ -9,12 +9,42 @@
 
     <meta name="description"
         content="Laboratoire pratique Microsoft Entra ID consacré à la gestion des identités, des utilisateurs et des groupes de sécurité.">
+    <meta name="author" content="Olivier Eshiki">
+
+    <link rel="canonical" href="https://oliviereshiki.github.io/lab001.html">
 
     <!-- Bootstrap 5 -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+        <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+        integrity="sha384-XGjxtQfXaH2tnPFa9x+ruJTuLE3Aa6LhHSWRr1XeTyhezb4abCG4ccI5AkVDxqC+" crossorigin="anonymous">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
 </head>
 
 <body class="bg-light">
+    <!-- Navigation -->
+    <nav class="navbar navbar-dark bg-dark">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+                Olivier Eshiki
+            </a>
+
+            <a href="index.html#projets" class="btn btn-outline-light btn-sm">
+
+                <i class="bi bi-arrow-left" aria-hidden="true"></i>
+                Retour au portfolio
+
+            </a>
+
+        </div>
+
+    </nav>
 
     <!-- En-tête -->
     <header class="bg-primary text-white py-5">
@@ -58,10 +88,6 @@
         </section>
 
         <!-- Autres sections -->
-
-        <a href="index.html" class="btn btn-outline-primary mb-4">
-            Retour au portfolio
-        </a>
 
         <section class="card shadow-sm mb-4">
             <div class="card-body">
@@ -107,21 +133,95 @@
                 </p>
 
                 <p>
-                    Cette vérification illustre le principe du moindre
-                    privilège et le contrôle d'accès basé sur les rôles
-                    (RBAC).
+                    Cette vérification permet de distinguer
+                    l'appartenance à un groupe de sécurité
+                    de l'attribution d'un rôle administratif
+                    dans Microsoft Entra ID.
+                </p>
+
+                <p>
+                    Elle illustre le principe du moindre privilège :
+                    un utilisateur ne doit disposer que des
+                    autorisations nécessaires à l'exercice
+                    de ses fonctions.
                 </p>
             </div>
         </section>
 
+        <!-- Compétences mobilisées -->
+        <section class="card shadow-sm mb-4">
+
+            <div class="card-body">
+
+                <h2>
+                    <i class="bi bi-mortarboard text-primary" aria-hidden="true"></i>
+                    Compétences mobilisées
+                </h2>
+
+                <ul>
+                    <li>Administration Microsoft Entra ID.</li>
+                    <li>Gestion des identités numériques.</li>
+                    <li>Gestion des utilisateurs et groupes.</li>
+                    <li>Vérification des appartenances.</li>
+                    <li>Consultation des rôles administratifs.</li>
+                    <li>Diagnostic des autorisations.</li>
+                    <li>Application du principe du moindre privilège.</li>
+                </ul>
+
+                <div class="d-flex flex-wrap gap-2">
+
+                    <span class="badge text-bg-primary">
+                        Microsoft Entra ID
+                    </span>
+
+                    <span class="badge text-bg-secondary">
+                        IAM
+                    </span>
+
+                    <span class="badge text-bg-secondary">
+                        Security Groups
+                    </span>
+
+                    <span class="badge text-bg-secondary">
+                        Support IT
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
     </main>
 
-    <footer class="text-center py-4 bg-dark text-white">
-        <p class="mb-0">Portfolio informatique — Laboratoire LAB-001</p>
+    <footer class="bg-dark text-light py-4">
+
+        <div class="container text-center">
+
+            <p class="mb-2">
+                Olivier Eshiki
+            </p>
+
+            <p class="small mb-3">
+                Technicien diplômé ES en télécommunications
+                | Support IT | Réseaux et systèmes
+            </p>
+
+            <a href="https://github.com/oliviereshiki" target="_blank" rel="noopener noreferrer"
+                class="text-light text-decoration-none">
+
+                <i class="bi bi-github" aria-hidden="true"></i>
+                GitHub
+
+            </a>
+
+            <p class="small mt-3 mb-0">
+                &copy; 2026 Olivier Eshiki
+            </p>
+
+        </div>
+
     </footer>
-
-
-
 
 </body>
 

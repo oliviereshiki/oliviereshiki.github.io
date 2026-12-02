@@ -1,0 +1,236 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 1000 720"
+     font-family="Arial, sans-serif">
+
+    <title>Architecture réseau multisite - Diplôme ES 2020</title>
+
+    <!-- Arrière-plan -->
+    <rect width="1000" height="720" fill="#f8f9fa"/>
+
+    <!-- Titre -->
+    <text x="500" y="35" text-anchor="middle"
+          font-size="24" font-weight="bold" fill="#212529">
+        Architecture réseau multisite
+    </text>
+
+    <text x="500" y="60" text-anchor="middle"
+          font-size="15" fill="#6c757d">
+        Travail de diplôme ES - ETML-ES - 2020
+    </text>
+
+    <!-- Zones des deux sites -->
+    <rect x="30" y="210" width="440" height="450"
+          rx="12" fill="#eff6ff" stroke="#93c5fd"/>
+
+    <rect x="530" y="210" width="440" height="450"
+          rx="12" fill="#ffffff" stroke="#94a3b8"/>
+
+    <g font-size="18" font-weight="bold"
+       text-anchor="middle" fill="#334155">
+
+        <text x="250" y="238">SITE PRINCIPAL</text>
+        <text x="750" y="238">SITE SECONDAIRE</text>
+
+    </g>
+
+    <!-- Connexions WAN -->
+    <g stroke="#64748b" stroke-width="2" fill="none">
+
+        <path d="M500 155 V185 H250 V260"/>
+        <path d="M500 185 H750 V260"/>
+        <path d="M210 135 H400"/>
+
+    </g>
+
+    <!-- Internet -->
+    <rect x="400" y="105" width="200" height="50"
+          rx="25" fill="#e2e8f0" stroke="#94a3b8"/>
+
+    <text x="500" y="135" text-anchor="middle"
+          font-size="18" font-weight="bold" fill="#334155">
+        Internet / WAN
+    </text>
+
+    <!-- Utilisateur distant -->
+    <rect x="30" y="100" width="180" height="65"
+          rx="8" fill="#ffffff" stroke="#94a3b8"/>
+
+    <g text-anchor="middle" fill="#334155">
+
+        <text x="120" y="125" font-size="15">
+            Utilisateur distant
+        </text>
+
+        <text x="120" y="148" font-size="14">
+            Client OpenVPN
+        </text>
+
+    </g>
+
+    <!-- Connexions VPN -->
+    <g stroke="#198754" stroke-width="3"
+       stroke-dasharray="8 5" fill="none">
+
+        <path d="M350 290 H650"/>
+        <path d="M120 165 V190 H60 V290 H150"/>
+
+    </g>
+
+    <g font-size="14" font-weight="bold" fill="#198754">
+
+        <text x="500" y="280" text-anchor="middle">
+            VPN IPsec - Site à site
+        </text>
+
+        <text x="70" y="205">OpenVPN</text>
+
+    </g>
+
+    <!-- Pare-feu pfSense -->
+    <g fill="#0d6efd">
+
+        <rect x="150" y="260" width="200" height="65" rx="8"/>
+        <rect x="650" y="260" width="200" height="65" rx="8"/>
+
+    </g>
+
+    <g fill="#ffffff" text-anchor="middle">
+
+        <text x="250" y="286" font-size="20"
+              font-weight="bold">pfSense</text>
+
+        <text x="250" y="308" font-size="14">
+            PC Engines APU4
+        </text>
+
+        <text x="750" y="286" font-size="20"
+              font-weight="bold">pfSense</text>
+
+        <text x="750" y="308" font-size="14">
+            PC Engines APU4
+        </text>
+
+    </g>
+
+    <!-- Connexions LAN et VLAN -->
+    <g stroke="#64748b" stroke-width="2" fill="none">
+
+        <path d="M250 325 V360"/>
+        <path d="M750 325 V360"/>
+
+        <path d="M250 400 V425 H140 V450"/>
+        <path d="M250 425 H360 V450"/>
+        <path d="M250 425 V535"/>
+
+        <path d="M750 400 V425 H640 V450"/>
+        <path d="M750 425 H860 V450"/>
+
+    </g>
+
+    <!-- Switches -->
+    <g fill="#475569">
+
+        <rect x="160" y="360" width="180" height="40" rx="6"/>
+        <rect x="660" y="360" width="180" height="40" rx="6"/>
+
+    </g>
+
+    <g fill="#ffffff" font-size="15" text-anchor="middle">
+
+        <text x="250" y="385">Switch / Trunk</text>
+        <text x="750" y="385">Switch / Trunk</text>
+
+    </g>
+
+    <!-- VLAN Data -->
+    <g fill="#ffffff" stroke="#0d6efd">
+
+        <rect x="50" y="450" width="180" height="65" rx="6"/>
+        <rect x="550" y="450" width="180" height="65" rx="6"/>
+
+    </g>
+
+    <!-- VLAN VoIP -->
+    <g fill="#ffffff" stroke="#0d6efd">
+
+        <rect x="270" y="450" width="180" height="65" rx="6"/>
+        <rect x="770" y="450" width="180" height="65" rx="6"/>
+
+    </g>
+
+    <!-- VLAN Management -->
+    <rect x="160" y="535" width="180" height="65"
+          rx="6" fill="#ffffff" stroke="#0d6efd"/>
+
+    <!-- Libellés des VLAN -->
+    <g text-anchor="middle" fill="#334155">
+
+        <g font-size="16" font-weight="bold">
+
+            <text x="140" y="475">VLAN Data</text>
+            <text x="360" y="475">VLAN VoIP</text>
+            <text x="640" y="475">VLAN Data</text>
+            <text x="860" y="475">VLAN VoIP</text>
+            <text x="250" y="560">VLAN Management</text>
+
+        </g>
+
+        <g font-size="14">
+
+            <text x="140" y="497">192.168.10.0/24</text>
+            <text x="360" y="497">192.168.20.0/24</text>
+            <text x="640" y="497">192.168.40.0/24</text>
+            <text x="860" y="497">192.168.50.0/24</text>
+            <text x="250" y="582">192.168.30.0/24</text>
+
+        </g>
+
+    </g>
+
+    <!-- Connexion DMZ -->
+    <path d="M150 310 H40 V568 H50"
+          stroke="#d97706"
+          stroke-width="2"
+          fill="none"/>
+
+    <!-- DMZ du site principal -->
+    <rect x="50" y="535" width="100" height="65"
+          rx="6" fill="#fff7ed" stroke="#d97706"/>
+
+    <g text-anchor="middle" fill="#92400e">
+
+        <text x="100" y="560" font-size="16"
+              font-weight="bold">DMZ</text>
+
+        <text x="100" y="582" font-size="12">
+            Serveur Web
+        </text>
+
+    </g>
+
+    <!-- Légende -->
+    <g font-size="13" fill="#334155">
+
+        <rect x="180" y="685" width="15" height="15"
+              rx="3" fill="#0d6efd"/>
+
+        <text x="205" y="697">Pare-feu</text>
+
+        <path d="M340 692 H380" stroke="#198754"
+              stroke-width="3" stroke-dasharray="8 5"/>
+
+        <text x="390" y="697">Tunnel VPN</text>
+
+        <path d="M540 692 H580" stroke="#64748b"
+              stroke-width="2"/>
+
+        <text x="590" y="697">Connexion réseau</text>
+
+        <rect x="760" y="685" width="15" height="15"
+              rx="3" fill="#d97706"/>
+
+        <text x="785" y="697">DMZ</text>
+
+    </g>
+
+</svg>

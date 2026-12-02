@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Travail de diplôme ES | Olivier Eshiki</title>
+
+    <meta name="description" content="Travail de diplôme ES en télécommunications :
+          conception et sécurisation d'une infrastructure réseau
+          multisite avec pfSense, VLAN, IPsec et OpenVPN.">
+
+    <meta name="author" content="Olivier Eshiki">
+
+    <link rel="canonical" href="https://oliviereshiki.github.io/diplome-es.html">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+        integrity="sha384-XGjxtQfXaH2tnPFa9x+ruJTuLE3Aa6LhHSWRr1XeTyhezb4abCG4ccI5AkVDxqC+" crossorigin="anonymous">
+
+
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-dark bg-dark">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+                Olivier Eshiki
+            </a>
+
+            <a href="index.html#projets" class="btn btn-outline-light btn-sm">
+
+                <i class="bi bi-arrow-left" aria-hidden="true"></i>
+                Retour au portfolio
+
+            </a>
+
+        </div>
+
+    </nav>
+
+    <!-- Présentation du projet -->
+    <header class="bg-light border-bottom py-5">
+
+        <div class="container text-center">
+
+            <i class="bi bi-mortarboard display-3 text-primary" aria-hidden="true"></i>
+
+            <p class="text-uppercase text-muted mt-3 mb-2">
+                Travail de diplôme ES
+            </p>
+
+            <h1 class="display-5 fw-bold">
+                Conception et sécurisation d'une
+                infrastructure réseau multisite
+            </h1>
+
+            <p class="lead mt-3">
+                Pare-feu pfSense, segmentation réseau
+                et interconnexion sécurisée par VPN
+            </p>
+
+            <p class="text-muted">
+                ETML-ES | Télécommunications | Septembre 2020
+            </p>
+
+            <div class="d-flex flex-wrap justify-content-center gap-2">
+
+                <span class="badge text-bg-primary">pfSense</span>
+                <span class="badge text-bg-secondary">VLAN</span>
+                <span class="badge text-bg-secondary">DMZ</span>
+                <span class="badge text-bg-secondary">IPsec</span>
+                <span class="badge text-bg-secondary">OpenVPN</span>
+                <span class="badge text-bg-secondary">VoIP</span>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <main class="container py-5">
+
+        <!-- Contexte du projet -->
+        <section id="contexte" class="mb-5">
+
+            <h2 class="h3 border-bottom pb-3 mb-4">
+                <i class="bi bi-info-circle text-primary" aria-hidden="true"></i>
+                Contexte du projet
+            </h2>
+
+            <p>
+                Dans le cadre de ma formation de technicien
+                diplômé ES en télécommunications à l'ETML-ES,
+                j'ai réalisé un travail de diplôme consacré
+                à la conception et à la sécurisation
+                d'une infrastructure réseau multisite.
+            </p>
+
+            <p>
+                Réalisé sur une période de cinq semaines,
+                ce projet consistait à concevoir, installer,
+                configurer et tester une infrastructure
+                représentative des besoins d'une PME,
+                en s'appuyant sur la solution pfSense
+                et des équipements PC Engines APU4.
+            </p>
+
+            <p>
+                L'enjeu principal était de sécuriser les
+                communications entre deux sites distants,
+                de segmenter les réseaux internes et de
+                permettre un accès distant sécurisé.
+            </p>
+
+        </section>
+
+
+        <!-- Objectifs du projet -->
+        <section id="objectifs" class="mb-5">
+
+            <h2 class="h3 border-bottom pb-3 mb-4">
+                <i class="bi bi-bullseye text-primary" aria-hidden="true"></i>
+                Objectifs du projet
+            </h2>
+
+            <div class="row g-4">
+
+                <!-- Objectif 1 -->
+                <div class="col-md-4">
+
+                    <div class="card h-100 shadow-sm">
+
+                        <div class="card-body">
+
+                            <i class="bi bi-search display-6 text-primary" aria-hidden="true"></i>
+
+                            <h3 class="h5 mt-3">
+                                01 — Étude de la solution
+                            </h3>
+
+                            <p>
+                                Étudier les fonctionnalités de pfSense,
+                                comparer les équipements matériels
+                                compatibles et identifier les prérequis
+                                nécessaires à son installation.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Objectif 2 -->
+                <div class="col-md-4">
+
+                    <div class="card h-100 shadow-sm">
+
+                        <div class="card-body">
+
+                            <i class="bi bi-diagram-3 display-6 text-primary" aria-hidden="true"></i>
+
+                            <h3 class="h5 mt-3">
+                                02 — Infrastructure et sécurité
+                            </h3>
+
+                            <p>
+                                Déployer deux infrastructures réseau,
+                                configurer les VLAN Data et VoIP,
+                                la DMZ, les règles de filtrage,
+                                le portail captif et les outils
+                                de supervision.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Objectif 3 -->
+                <div class="col-md-4">
+
+                    <div class="card h-100 shadow-sm">
+
+                        <div class="card-body">
+
+                            <i class="bi bi-shield-lock display-6 text-primary" aria-hidden="true"></i>
+
+                            <h3 class="h5 mt-3">
+                                03 — Interconnexion sécurisée
+                            </h3>
+
+                            <p>
+                                Mettre en place une connexion VPN
+                                site à site et permettre aux
+                                utilisateurs externes d'accéder
+                                au réseau principal via un VPN
+                                hôte à site.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Architecture réseau -->
+        <section id="architecture" class="mb-5">
+
+            <h2 class="h3 border-bottom pb-3 mb-4">
+                <i class="bi bi-diagram-3 text-primary" aria-hidden="true"></i>
+                Architecture réseau multisite
+            </h2>
+
+            <p>
+                L'infrastructure repose sur deux sites distants,
+                chacun équipé d'un pare-feu pfSense installé
+                sur un équipement PC Engines APU4.
+            </p>
+
+            <p>
+                Les réseaux internes sont segmentés en VLAN.
+                Un tunnel VPN IPsec assure l'interconnexion
+                des deux sites, tandis qu'OpenVPN permet
+                un accès distant sécurisé au site principal.
+            </p>
+
+            <figure class="text-center my-4">
+
+                <img src="images/architecture-diplome-es.svg" class="img-fluid border rounded shadow-sm" width="1000"
+                    height="720" alt="Architecture réseau multisite avec deux
+     pare-feu pfSense, VLAN Data, VoIP et Management,
+     DMZ, VPN IPsec et accès distant OpenVPN." loading="lazy">
+
+                <figcaption class="text-muted small mt-3">
+                    Schéma de principe de l'infrastructure
+                    réseau — Travail de diplôme ES, 2020.
+                </figcaption>
+
+            </figure>
+
+            <h3 class="h5 mt-4 mb-3">
+                Plan d'adressage IPv4
+            </h3>
+
+            <div class="table-responsive">
+
+                <table class="table table-bordered table-striped">
+
+                    <thead class="table-dark">
+                        <tr>
+                            <th scope="col">Réseau</th>
+                            <th scope="col">Site principal</th>
+                            <th scope="col">Site secondaire</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <th scope="row">VLAN Data</th>
+                            <td>192.168.10.0/24</td>
+                            <td>192.168.40.0/24</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">VLAN VoIP</th>
+                            <td>192.168.20.0/24</td>
+                            <td>192.168.50.0/24</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">VLAN Management</th>
+                            <td>192.168.30.0/24</td>
+                            <td>Non applicable</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <!-- Technologies utilisées -->
+        <section id="technologies" class="mb-5">
+
+            <h2 class="h3 border-bottom pb-3 mb-4">
+                <i class="bi bi-cpu text-primary" aria-hidden="true"></i>
+                Technologies utilisées
+            </h2>
+
+            <div class="row g-4">
+
+                <!-- Infrastructure -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+
+                            <i class="bi bi-server fs-2 text-primary" aria-hidden="true"></i>
+
+                            <h3 class="h5 mt-3">Infrastructure</h3>
+
+                            <ul class="mb-0">
+                                <li>pfSense</li>
+                                <li>PC Engines APU4</li>
+                                <li>Switches réseau</li>
+                            </ul>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Réseaux -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+
+                            <i class="bi bi-diagram-3 fs-2 text-primary" aria-hidden="true"></i>
+
+                            <h3 class="h5 mt-3">Réseaux</h3>
+
+                            <ul class="mb-0">
+                                <li>TCP/IP et IPv4</li>
+                                <li>VLAN et Trunk</li>
+                                <li>DHCP</li>
+                                <li>LAN, WAN et DMZ</li>
+                            </ul>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sécurité -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+
+                            <i class="bi bi-shield-lock fs-2 text-primary" aria-hidden="true"></i>
+
+                            <h3 class="h5 mt-3">Sécurité réseau</h3>
+
+                            <ul class="mb-0">
+                                <li>Règles de pare-feu</li>
+                                <li>Filtrage L3 et L4</li>
+                                <li>Filtrage URL</li>
+                                <li>NAT</li>
+                            </ul>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- VPN -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+
+                            <i class="bi bi-lock fs-2 text-primary" aria-hidden="true"></i>
+
+                            <h3 class="h5 mt-3">Connexions VPN</h3>
+
+                            <ul class="mb-0">
+                                <li>IPsec</li>
+                                <li>OpenVPN</li>
+                                <li>VPN site à site</li>
+                                <li>VPN hôte à site</li>
+                            </ul>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contrôle des accès -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+
+                            <i class="bi bi-person-lock fs-2 text-primary" aria-hidden="true"></i>
+
+                            <h3 class="h5 mt-3">Contrôle des accès</h3>
+
+                            <ul class="mb-0">
+                                <li>Portail captif</li>
+                                <li>Réseau WLAN invité</li>
+                                <li>Segmentation réseau</li>
+                                <li>Restrictions d'accès</li>
+                            </ul>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Supervision -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body">
+
+                            <i class="bi bi-activity fs-2 text-primary" aria-hidden="true"></i>
+
+                            <h3 class="h5 mt-3">Supervision et diagnostic</h3>
+
+                            <ul class="mb-0">
+                                <li>Analyse du trafic réseau</li>
+                                <li>Journaux système (Logs)</li>
+                                <li>Monitoring des services</li>
+                                <li>Tests de connectivité</li>
+                            </ul>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+        <!-- Réalisations techniques -->
+        <section id="realisations" class="mb-5">
+
+            <h2 class="h3 border-bottom pb-3 mb-4">
+                <i class="bi bi-tools text-primary" aria-hidden="true"></i>
+                Réalisations techniques
+            </h2>
+
+            <div class="list-group shadow-sm">
+
+                <div class="list-group-item p-3">
+                    <h3 class="h5">
+                        01 — Étude et déploiement de pfSense
+                    </h3>
+                    <p class="mb-0">
+                        Comparaison des solutions matérielles,
+                        installation et configuration de pfSense
+                        sur deux équipements PC Engines APU4.
+                    </p>
+                </div>
+
+                <div class="list-group-item p-3">
+                    <h3 class="h5">
+                        02 — Segmentation de l'infrastructure
+                    </h3>
+                    <p class="mb-0">
+                        Configuration des interfaces réseau,
+                        des VLAN Data, VoIP et Management,
+                        de l'adressage IPv4 et des services DHCP.
+                    </p>
+                </div>
+
+                <div class="list-group-item p-3">
+                    <h3 class="h5">
+                        03 — Sécurisation des communications
+                    </h3>
+                    <p class="mb-0">
+                        Définition, configuration et validation
+                        des règles de filtrage réseau L3 et L4,
+                        du filtrage URL et des accès à la DMZ.
+                    </p>
+                </div>
+
+                <div class="list-group-item p-3">
+                    <h3 class="h5">
+                        04 — Gestion des accès invités
+                    </h3>
+                    <p class="mb-0">
+                        Mise en place et test d'un portail captif
+                        pour contrôler l'accès à Internet
+                        des utilisateurs invités.
+                    </p>
+                </div>
+
+                <div class="list-group-item p-3">
+                    <h3 class="h5">
+                        05 — Interconnexion VPN
+                    </h3>
+                    <p class="mb-0">
+                        Configuration d'un tunnel IPsec entre
+                        les deux sites et d'un accès distant
+                        OpenVPN vers le site principal.
+                        Réalisation de tests de connectivité.
+                    </p>
+                </div>
+
+                <div class="list-group-item p-3">
+                    <h3 class="h5">
+                        06 — Supervision et diagnostic
+                    </h3>
+                    <p class="mb-0">
+                        Analyse des journaux système,
+                        surveillance du trafic, vérification
+                        de l'état des services et réalisation
+                        de scénarios de tests réseau.
+                    </p>
+                </div>
+
+                <div class="list-group-item p-3">
+                    <h3 class="h5">
+                        07 — Documentation technique
+                    </h3>
+                    <p class="mb-0">
+                        Rédaction d'un rapport technique,
+                        d'un guide d'installation et de
+                        configuration, ainsi que d'un protocole
+                        de tests.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Résultats obtenus -->
+        <section id="resultats" class="mb-5">
+
+            <h2 class="h3 border-bottom pb-3 mb-4">
+                <i class="bi bi-check-circle text-primary" aria-hidden="true"></i>
+                Résultats obtenus
+            </h2>
+
+            <div class="alert alert-success">
+
+                <h3 class="h5">
+                    <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                    Objectifs principaux atteints
+                </h3>
+
+                <p class="mb-0">
+                    Les trois objectifs définis dans le cadre
+                    du travail de diplôme ont été atteints
+                    au terme des cinq semaines de réalisation,
+                    avec certaines pistes d'amélioration
+                    identifiées lors des tests.
+                </p>
+
+            </div>
+
+            <ul class="list-group shadow-sm">
+
+                <li class="list-group-item">
+                    <i class="bi bi-check-circle-fill text-success" aria-hidden="true"></i>
+                    Étude comparative des solutions matérielles
+                    et des fonctionnalités de pfSense.
+                </li>
+
+                <li class="list-group-item">
+                    <i class="bi bi-check-circle-fill text-success" aria-hidden="true"></i>
+                    Déploiement des deux infrastructures réseau.
+                </li>
+
+                <li class="list-group-item">
+                    <i class="bi bi-check-circle-fill text-success" aria-hidden="true"></i>
+                    Segmentation des réseaux internes en VLAN.
+                </li>
+
+                <li class="list-group-item">
+                    <i class="bi bi-check-circle-fill text-success" aria-hidden="true"></i>
+                    Configuration et validation des règles
+                    de filtrage réseau.
+                </li>
+
+                <li class="list-group-item">
+                    <i class="bi bi-check-circle-fill text-success" aria-hidden="true"></i>
+                    Mise en service d'un portail captif fonctionnel.
+                </li>
+
+                <li class="list-group-item">
+                    <i class="bi bi-check-circle-fill text-success" aria-hidden="true"></i>
+                    Mise en place et tests des solutions
+                    VPN IPsec et OpenVPN.
+                </li>
+
+                <li class="list-group-item">
+                    <i class="bi bi-check-circle-fill text-success" aria-hidden="true"></i>
+                    Évaluation des outils de supervision
+                    et de surveillance du trafic.
+                </li>
+
+            </ul>
+
+        </section>
+
+        <!-- Difficultés et améliorations -->
+        <section id="ameliorations" class="mb-5">
+
+            <h2 class="h3 border-bottom pb-3 mb-4">
+                <i class="bi bi-wrench-adjustable text-primary" aria-hidden="true"></i>
+                Difficultés et pistes d'amélioration
+            </h2>
+
+            <p>
+                Les phases de configuration et de validation
+                ont permis d'identifier plusieurs axes
+                d'amélioration de l'infrastructure.
+            </p>
+
+            <div class="row g-4">
+
+                <!-- Difficulté 1 -->
+                <div class="col-md-6">
+
+                    <div class="card h-100 shadow-sm">
+
+                        <div class="card-body">
+
+                            <i class="bi bi-signpost-split
+                              fs-2 text-primary" aria-hidden="true"></i>
+
+                            <h3 class="h5 mt-3">
+                                Routage Internet multisite
+                            </h3>
+
+                            <p>
+                                L'acheminement du trafic Internet
+                                du site secondaire via le site
+                                principal nécessitait des
+                                investigations supplémentaires.
+                            </p>
+
+                            <h4 class="h6">
+                                Pistes d'amélioration
+                            </h4>
+
+                            <ul class="mb-0">
+                                <li>Analyse des tables de routage.</li>
+                                <li>Vérification des règles NAT.</li>
+                                <li>Contrôle des paramètres IPsec.</li>
+                                <li>Tests des chemins réseau.</li>
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Difficulté 2 -->
+                <div class="col-md-6">
+
+                    <div class="card h-100 shadow-sm">
+
+                        <div class="card-body">
+
+                            <i class="bi bi-diagram-3
+                              fs-2 text-primary" aria-hidden="true"></i>
+
+                            <h3 class="h5 mt-3">
+                                Connectivité des VLAN via IPsec
+                            </h3>
+
+                            <p>
+                                Après l'intégration des VLAN,
+                                certaines communications entre
+                                les deux sites via le tunnel VPN
+                                restaient à résoudre.
+                            </p>
+
+                            <h4 class="h6">
+                                Pistes d'amélioration
+                            </h4>
+
+                            <ul class="mb-0">
+                                <li>Vérification des sous-réseaux.</li>
+                                <li>Analyse des paramètres IPsec.</li>
+                                <li>Contrôle des règles de pare-feu.</li>
+                                <li>Capture et analyse du trafic.</li>
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <p class="mt-4">
+                Ces difficultés constituent des cas pratiques
+                intéressants pour approfondir mes compétences
+                en diagnostic réseau, en routage et en
+                sécurisation des infrastructures multisites.
+            </p>
+
+        </section>
+
+        <!-- Compétences acquises -->
+        <section id="competences" class="mb-5">
+
+            <h2 class="h3 border-bottom pb-3 mb-4">
+                <i class="bi bi-mortarboard text-primary" aria-hidden="true"></i>
+                Compétences mobilisées et acquises
+            </h2>
+
+            <div class="row g-4">
+
+                <!-- Compétences techniques -->
+                <div class="col-md-6">
+
+                    <div class="card h-100 shadow-sm">
+
+                        <div class="card-body">
+
+                            <h3 class="h5 mb-3">
+                                <i class="bi bi-cpu text-primary" aria-hidden="true"></i>
+                                Compétences techniques
+                            </h3>
+
+                            <ul class="mb-0">
+                                <li>Conception d'architectures réseau.</li>
+                                <li>Administration de pare-feu.</li>
+                                <li>Adressage IPv4 et segmentation VLAN.</li>
+                                <li>Configuration de connexions VPN.</li>
+                                <li>Sécurisation des infrastructures.</li>
+                                <li>Supervision et diagnostic réseau.</li>
+                                <li>Validation des configurations.</li>
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Compétences transversales -->
+                <div class="col-md-6">
+
+                    <div class="card h-100 shadow-sm">
+
+                        <div class="card-body">
+
+                            <h3 class="h5 mb-3">
+                                <i class="bi bi-person-gear text-primary" aria-hidden="true"></i>
+                                Compétences transversales
+                            </h3>
+
+                            <ul class="mb-0">
+                                <li>Gestion et planification de projet.</li>
+                                <li>Analyse des besoins techniques.</li>
+                                <li>Recherche et veille technologique.</li>
+                                <li>Résolution de problèmes.</li>
+                                <li>Autonomie dans la réalisation.</li>
+                                <li>Rédaction de documentation technique.</li>
+                                <li>Communication technique.</li>
+                            </ul>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Documentation technique -->
+        <section id="documentation" class="mb-5">
+
+            <h2 class="h3 border-bottom pb-3 mb-4">
+                <i class="bi bi-folder2-open text-primary" aria-hidden="true"></i>
+                Documentation technique
+            </h2>
+
+            <p>
+                Dans le cadre de ce travail de diplôme,
+                plusieurs documents techniques ont été
+                réalisés afin de documenter l'infrastructure,
+                les configurations et les procédures de validation.
+            </p>
+
+            <div class="list-group shadow-sm">
+
+                <div class="list-group-item p-3">
+                    <i class="bi bi-file-earmark-pdf
+                      text-danger me-2" aria-hidden="true"></i>
+                    Rapport technique du travail de diplôme
+                </div>
+
+                <div class="list-group-item p-3">
+                    <i class="bi bi-file-earmark-text
+                      text-primary me-2" aria-hidden="true"></i>
+                    Guide d'installation et de configuration
+                </div>
+
+                <div class="list-group-item p-3">
+                    <i class="bi bi-clipboard-check
+                      text-success me-2" aria-hidden="true"></i>
+                    Protocole de tests et de validation
+                </div>
+
+                <div class="list-group-item p-3">
+                    <i class="bi bi-diagram-3
+                      text-primary me-2" aria-hidden="true"></i>
+                    Schémas d'architecture réseau
+                </div>
+
+                <div class="list-group-item p-3">
+                    <i class="bi bi-calendar-check
+                      text-primary me-2" aria-hidden="true"></i>
+                    Planning et journal de projet
+                </div>
+
+            </div>
+
+            <p class="small text-muted mt-3">
+                Cette page présente une synthèse du travail
+                de diplôme. La documentation originale
+                n'est pas publiée intégralement pour des
+                raisons de confidentialité.
+            </p>
+
+        </section>
+
+        <!-- Conclusion -->
+        <section id="conclusion" class="mb-5">
+
+            <h2 class="h3 border-bottom pb-3 mb-4">
+                <i class="bi bi-flag text-primary" aria-hidden="true"></i>
+                Conclusion et continuité professionnelle
+            </h2>
+
+            <p>
+                Ce travail de diplôme a constitué une étape
+                importante dans mon parcours de technicien
+                ES en télécommunications. Il m'a permis
+                de mettre en pratique mes connaissances
+                en réseaux, en sécurité informatique et
+                en administration d'infrastructures.
+            </p>
+
+            <p>
+                Aujourd'hui, je poursuis le développement
+                et l'actualisation de ces compétences à travers
+                des laboratoires pratiques consacrés aux
+                réseaux informatiques, aux systèmes,
+                à la virtualisation, à la sécurité et
+                aux télécommunications.
+            </p>
+
+            <p>
+                Cette démarche s'inscrit dans ma volonté
+                de consolider mes compétences techniques
+                et d'évoluer professionnellement dans
+                les domaines du support informatique
+                et des infrastructures IT.
+            </p>
+
+            <div class="d-flex flex-wrap gap-2 mt-4">
+
+                <a href="https://github.com/oliviereshiki/IT-Infrastructure-Telecom-Labs" target="_blank"
+                    rel="noopener noreferrer" class="btn btn-primary">
+
+                    <i class="bi bi-github" aria-hidden="true"></i>
+                    Découvrir mes laboratoires IT
+
+                </a>
+
+                <a href="index.html#projets" class="btn btn-outline-secondary">
+
+                    <i class="bi bi-arrow-left" aria-hidden="true"></i>
+                    Retour aux projets
+
+                </a>
+
+            </div>
+
+        </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="bg-dark text-light py-4">
+
+        <div class="container text-center">
+
+            <p class="mb-2">
+                Olivier Eshiki
+            </p>
+
+            <p class="small mb-3">
+                Technicien diplômé ES en télécommunications
+                | Support IT | Réseaux et systèmes
+            </p>
+
+            <a href="https://github.com/oliviereshiki" target="_blank" rel="noopener noreferrer"
+                class="text-light text-decoration-none">
+
+                <i class="bi bi-github" aria-hidden="true"></i>
+                GitHub
+
+            </a>
+
+            <p class="small mt-3 mb-0">
+                &copy; 2026 Olivier Eshiki
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

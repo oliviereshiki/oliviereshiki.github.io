@@ -1,0 +1,39 @@
+/* =========================================
+   Portfolio - Accessibilité et personnalisation
+   ========================================= */
+
+/* Couleur principale accessible */
+:root {
+    --portfolio-primary: #0a58ca;
+}
+
+/* Contraste des liens de navigation */
+.navbar-dark {
+    --bs-navbar-color: #ffffff;
+    --bs-navbar-hover-color: #ffffff;
+    --bs-navbar-active-color: #ffffff;
+}
+
+/* Contraste du sous-titre de présentation */
+#accueil .lead {
+    color: var(--portfolio-primary) !important;
+}
+
+/* Contraste du bouton secondaire */
+.btn-outline-primary {
+    --bs-btn-color: #0a58ca;
+    --bs-btn-border-color: #0a58ca;
+    --bs-btn-hover-bg: #0a58ca;
+    --bs-btn-hover-border-color: #0a58ca;
+    --bs-btn-active-bg: #0a58ca;
+    --bs-btn-active-border-color: #0a58ca;
+}
+
+/* Amélioration visuelle au survol */
+.navbar .nav-link:hover {
+    text-decoration: underline;
+}
+/* Respect des proportions des images */
+.card-img-top {
+    height: auto;
+}

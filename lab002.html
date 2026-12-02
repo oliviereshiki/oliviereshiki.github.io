@@ -8,12 +8,43 @@
     <title>LAB-002 | Rôles et permissions Microsoft Entra ID</title>
     <meta name="description"
         content="Laboratoire Microsoft Entra ID consacré à la gestion des rôles administratifs, au RBAC et au principe du moindre privilège.">
+    <meta name="author" content="Olivier Eshiki">
+
+    <link rel="canonical" href="https://oliviereshiki.github.io/lab002.html">
 
     <!-- Bootstrap 5 -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+        <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+        integrity="sha384-XGjxtQfXaH2tnPFa9x+ruJTuLE3Aa6LhHSWRr1XeTyhezb4abCG4ccI5AkVDxqC+" crossorigin="anonymous">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
 </head>
 
 <body class="bg-light">
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-dark bg-dark">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+                Olivier Eshiki
+            </a>
+
+            <a href="index.html#projets" class="btn btn-outline-light btn-sm">
+
+                <i class="bi bi-arrow-left" aria-hidden="true"></i>
+                Retour au portfolio
+
+            </a>
+
+        </div>
+
+    </nav>
 
     <!-- En-tête -->
     <header class="bg-primary text-white py-5">
@@ -26,10 +57,6 @@
     </header>
 
     <main class="container my-5">
-
-        <a href="index.html" class="btn btn-outline-primary mb-4">
-            Retour au portfolio
-        </a>
 
         <!-- Contexte professionnel -->
         <section class="card shadow-sm mb-4">
@@ -86,9 +113,14 @@
                     conservés après la révocation du rôle.
                 </p>
 
-                <div class="alert alert-success">
-                    Résultat : révocation des permissions
-                    administratives vérifiée avec succès.
+                <div class="alert alert-success mb-0">
+
+                    <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+
+                    Résultat : révocation de l'attribution directe
+                    du rôle Administrateur d'utilisateurs
+                    vérifiée avec succès.
+
                 </div>
             </div>
         </section>
@@ -116,25 +148,84 @@
             </div>
         </section>
 
-        <!-- Compétences -->
+        <!-- Compétences mobilisées -->
         <section class="card shadow-sm mb-4">
-            <div class="card-body">
-                <h2>Compétences développées</h2>
 
-                <span class="badge text-bg-primary">Microsoft Entra ID</span>
-                <span class="badge text-bg-secondary">RBAC</span>
-                <span class="badge text-bg-secondary">IAM</span>
-                <span class="badge text-bg-secondary">Support IT</span>
-                <span class="badge text-bg-secondary">Sécurité</span>
+            <div class="card-body">
+
+                <h2>
+                    <i class="bi bi-mortarboard text-primary" aria-hidden="true"></i>
+                    Compétences mobilisées
+                </h2>
+
+                <ul>
+                    <li>Administration Microsoft Entra ID.</li>
+                    <li>Gestion des rôles administratifs.</li>
+                    <li>Contrôle d'accès basé sur les rôles (RBAC).</li>
+                    <li>Analyse des attributions de rôles.</li>
+                    <li>Attribution et révocation des rôles.</li>
+                    <li>Vérification des autorisations.</li>
+                    <li>Application du principe du moindre privilège.</li>
+                    <li>Contrôle des accès et des identités.</li>
+                </ul>
+
+                <div class="d-flex flex-wrap gap-2">
+
+                    <span class="badge text-bg-primary">
+                        Microsoft Entra ID
+                    </span>
+
+                    <span class="badge text-bg-secondary">
+                        RBAC
+                    </span>
+
+                    <span class="badge text-bg-secondary">
+                        IAM
+                    </span>
+
+                    <span class="badge text-bg-secondary">
+                        Support IT
+                    </span>
+
+                    <span class="badge text-bg-secondary">
+                        Sécurité
+                    </span>
+
+                </div>
+
             </div>
+
         </section>
 
     </main>
 
-    <footer class="text-center py-4 bg-dark text-white">
-        <p class="mb-0">
-            Portfolio informatique — Laboratoire LAB-002
-        </p>
+    <footer class="bg-dark text-light py-4">
+
+        <div class="container text-center">
+
+            <p class="mb-2">
+                Olivier Eshiki
+            </p>
+
+            <p class="small mb-3">
+                Technicien diplômé ES en télécommunications
+                | Support IT | Réseaux et systèmes
+            </p>
+
+            <a href="https://github.com/oliviereshiki" target="_blank" rel="noopener noreferrer"
+                class="text-light text-decoration-none">
+
+                <i class="bi bi-github" aria-hidden="true"></i>
+                GitHub
+
+            </a>
+
+            <p class="small mt-3 mb-0">
+                &copy; 2026 Olivier Eshiki
+            </p>
+
+        </div>
+
     </footer>
 
 </body>

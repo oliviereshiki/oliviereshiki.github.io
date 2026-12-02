@@ -47,3 +47,17 @@ coverage/
 
 # Local cache
 .cache/
+
+# Credentials and SSH private keys
+credentials.json
+secrets.json
+secrets.yml
+secrets.yaml
+id_rsa
+id_ed25519
+
+# Confidential academic documents
+2019_O-E_Rapport_v_finale.pdf
+
+# Local portfolio backups
+Backup-Portfolio-*/
